@@ -1,0 +1,26 @@
+# 默认代码所有者
+* @your-org/maintainers
+
+# Agent模块
+/src/agents/ @your-org/agent-team
+
+# API层
+/src/api/ @your-org/backend-team
+
+# 配置
+/src/config/ @your-org/backend-team
+
+# 数据库模型
+/src/models/ @your-org/backend-team
+
+# 工作流引擎
+/src/workflow/ @your-org/agent-team
+
+# 合规模块
+/src/compliance/ @your-org/compliance-team
+
+# 基础设施
+/docker-compose.yml @your-org/devops
+/Dockerfile @your-org/devops
+/k8s/ @your-org/devops
+/.github/ @your-org/devops
